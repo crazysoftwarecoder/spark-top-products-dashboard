@@ -1,0 +1,7 @@
+kafka-python-ng==2.2.2
+pyspark==3.5.0
+redis==5.0.1
+streamlit==1.28.0
+plotly==5.17.0
+pandas==2.1.1
+
